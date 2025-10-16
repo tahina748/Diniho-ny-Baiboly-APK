@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme fototra ho an'ny fampiharana aorian'ny splash screen -->
+    <style name="Theme.DINIHO_NY_BAIBOLY" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Theme manokana ho an'ny Splash Screen -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Loko fototra haseho -->
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <!-- Sary famantarana eo afovoany -->
+        <!-- VAOVAO -->
+        <!-- TALOHA -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <!-- Atao tsy mihetsika aloha raha sary tsotra -->
+        <item name="windowSplashScreenAnimationDuration">0</item>
+        <!-- Theme izay hiseho aorian'ny splash screen -->
+        <item name="postSplashScreenTheme">@style/Theme.DINIHO_NY_BAIBOLY</item>
+    </style>
+</resources>
